@@ -5,12 +5,12 @@
 > **Developer toolkit สำหรับนักพัฒนาไทย** — ใช้งานได้ทันทีในเบราว์เซอร์ ไม่ต้องติดตั้ง ไม่ส่งข้อมูลออกไปไหน
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-6366f1?style=flat-square&logo=github)](https://devgreenpink.github.io/dev-utility-toolkit/)
-[![Version](https://img.shields.io/badge/version-2.10-34d399?style=flat-square)]()
+[![Version](https://img.shields.io/badge/version-2.11-34d399?style=flat-square)]()
 [![PWA](https://img.shields.io/badge/PWA-Installable-f472b6?style=flat-square)]()
 [![No Backend](https://img.shields.io/badge/No-Backend%20Required-22d3ee?style=flat-square)]()
 [![Offline Ready](https://img.shields.io/badge/Offline-Ready-fbbf24?style=flat-square)]()
 
-เครื่องมือ 40 อย่างใน 7 หมวด ทำงานบน client-side ทั้งหมด ไม่มี server ไม่มี API ของเราเอง ไม่มี tracking
+เครื่องมือ 42 อย่างใน 7 หมวด ทำงานบน client-side ทั้งหมด ไม่มี server ไม่มี API ของเราเอง ไม่มี tracking
 
 ---
 
@@ -33,6 +33,11 @@
 ลากไฟล์มาวางที่ไหนก็ได้ในหน้า ระบบดูจากชื่อไฟล์และเนื้อหาแล้วเปิดเครื่องมือให้ รูปภาพจะไปที่ QR & Barcode Reader
 
 ---
+
+## มีอะไรใหม่ใน v2.11
+
+- **Kubeseal แยกเป็นเมนูของตัวเอง** ใต้ DevOps & Infra: ติดตั้ง controller, seal / merge / validate, backup และ restore master key, ลำดับแก้อาการ unseal ไม่ผ่าน
+- **Windows Commands แยกเป็นเมนูของตัวเอง** (ย้ายออกจาก CLI Cheatsheets): เช็ค IP / host / URL, port, PATH, SSH, WSL
 
 ## มีอะไรใหม่ใน v2.10
 
@@ -206,10 +211,12 @@
 | Docker & K8s | ไฟล์ตัวอย่าง 32 ไฟล์อธิบายทีละบรรทัด, การ mount ไฟล์, Helm, ArgoCD, แก้ปัญหา Pod · แผนผัง Pod ค้างตรงไหน / ใครสร้าง Pod |
 | Request Path | Browser → Load Balancer → Kong → Service → Pod, nginx |
 | Jenkins CI/CD | Jenkinsfile ทีละบรรทัด, shared library, CD แบบ GitOps, แก้ปัญหา pipeline |
-| kubectl Cheatsheet | คำสั่ง kubectl ที่ใช้บ่อย |
+| kubectl Cheatsheet | คำสั่ง kubectl ที่ใช้บ่อย · label / Service / memory · ลำดับแก้อาการ CrashLoopBackOff, OOMKilled, Pending |
+| Kubeseal | Sealed Secrets: ติดตั้ง, seal / merge / validate, backup และ restore master key, แก้ unseal ไม่ผ่าน |
 | K8s Secret Decoder | วาง Secret YAML / JSON แล้ว decode ทุก key, หลาย Secret (`---`) |
 | CLI Cheatsheets | Docker, DB2 CLP, Maven, pnpm |
-| Linux Command Cheatsheet | Ubuntu / Debian / RHEL |
+| Linux Command Cheatsheet | Ubuntu / Debian / RHEL · SSH, memory / Java heap · ลำดับแก้อาการ disk เต็ม, port ชน |
+| Windows Commands | PowerShell / cmd: เช็ค IP / host / URL, port, PATH, SSH, WSL · ลำดับแก้อาการเว็บเข้าไม่ได้ |
 | Git CLI Cheatsheet | commit, branch, rebase, stash, undo, tag / release · แผนผัง 4 พื้นที่ของ Git กับคำสั่งย้อนกลับ |
 | Cron Expression Builder | อธิบายเป็นภาษาไทย + 5 รอบถัดไปตาม timezone ที่เลือก · copy เป็น Spring `@Scheduled` หรือ Quarkus `@Scheduled` (Quartz) |
 | HTTP Status Code Reference | 32 status พร้อมคำอธิบาย ตัวอย่าง และชั้นที่ตอบ (แอป / Kong / nginx) |
