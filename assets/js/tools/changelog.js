@@ -4,6 +4,15 @@
 // date = release day YYYY-MM-DD (Asia/Bangkok). An item is a string, or [text, ...sub-bullets].
 // `code` and **bold** are rendered; everything else is escaped.
 const CHANGELOG=[
+  {v:'2.10',date:'2026-12-09',items:[
+    ['**Linux Commands เพิ่มเป็น 144 คำสั่ง**: คำสั่งพื้นฐาน (`pwd`, `mkdir -p`, `less`, `wc -l`, ...), SSH & REMOTE, USER & SYSTEM, ENV & SCHEDULE, TOOLS & CHECK',
+      'ดู RAM และ **Java heap** (`jcmd GC.heap_info`, `jstat -gcutil`, heap dump, thread dump)',
+      'SSH: `~/.ssh/config`, jump host (`ssh -J`), `ssh-copy-id`, `ssh -v`'],
+    ['**kubectl เพิ่มเป็น 152 คำสั่ง**: LABEL & SELECTOR, Service (selector / endpointslices / DNS), MEMORY & RESOURCE, JOB & AUTOSCALE, cordon / drain',
+      'กลุ่ม **KUBESEAL**: `--fetch-cert`, `--raw`, `--merge-into`, `--validate` และ backup master key'],
+    ['**CLI Cheatsheets มีชุด Windows** (77 คำสั่ง): เช็ค IP / host / URL (`Test-NetConnection`, `curl.exe`, `Resolve-DnsName`), port, process, PATH, SSH, WSL'],
+    '**กลุ่ม "อาการ: ..."** เรียงคำสั่งตามลำดับที่ควรรัน: CrashLoopBackOff, OOMKilled, ImagePullBackOff, Pending, Service เรียกไม่ได้, disk เต็ม, port ชน, Too many open files, RAM หมด, Permission denied (publickey), เว็บ / API เข้าไม่ได้ และอื่นๆ',
+  ]},
   {v:'2.9',date:'2026-10-22',items:[
     '**เปรียบเทียบ JWT สลับดูแบบ Raw ได้**: ปุ่ม "อ่านง่าย | Raw" ข้าง "เฉพาะที่ต่าง" แบบ Raw แสดงค่าเป็น JSON ตรงตาม token (เช่น `["user","admin"]`, `1767225600`) และยังไฮไลต์ช่องที่ต่างเหมือนเดิม',
   ]},
