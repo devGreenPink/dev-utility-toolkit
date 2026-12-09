@@ -920,7 +920,8 @@
     .cmd-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-color: var(--accent); }
     /* long commands (paths, URLs) have no break points: let them wrap instead of widening the card */
     .cmd-card > div { min-inline-size: 0; }
-    .cmd-code { font-family: var(--mono); font-size: .79rem; color: var(--accent2); margin-bottom: 4px; overflow-wrap: anywhere; }
+    /* no ligatures: JetBrains Mono draws != as ≠ and people retype what they read */
+    .cmd-code { font-family: var(--mono); font-size: .79rem; color: var(--accent2); margin-bottom: 4px; overflow-wrap: anywhere; font-variant-ligatures: none; }
     .cmd-desc { font-size: .74rem; color: var(--text-dim); }
     .cmd-highlight { background: color-mix(in srgb, var(--c-pink) 30%, transparent); border-radius: 2px; color: color-mix(in srgb, var(--c-pink) 75%, var(--text)); }
 
