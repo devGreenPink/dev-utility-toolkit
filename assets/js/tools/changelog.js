@@ -4,6 +4,9 @@
 // date = release day YYYY-MM-DD (Asia/Bangkok). An item is a string, or [text, ...sub-bullets].
 // `code` and **bold** are rendered; everything else is escaped.
 const CHANGELOG=[
+  {v:'2.12',date:'2026-12-09',items:[
+    'การ์ดคำสั่งใน cheatsheet แสดง `!=`, `->`, `>=` ตามที่พิมพ์จริง (ก่อนหน้านี้ฟอนต์รวมเป็นตัว `≠` ทำให้พิมพ์ตามผิด)',
+  ]},
   {v:'2.11',date:'2026-12-09',items:[
     '**Kubeseal แยกเป็นเมนูของตัวเอง** ใต้ DevOps & Infra: ติดตั้ง controller, seal / merge / validate, backup และ restore master key, ลำดับแก้อาการ unseal ไม่ผ่าน',
     '**Windows Commands แยกเป็นเมนูของตัวเอง** (ย้ายออกจาก CLI Cheatsheets): เช็ค IP / host / URL, port, PATH, SSH, WSL',
