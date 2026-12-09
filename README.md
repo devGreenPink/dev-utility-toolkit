@@ -5,7 +5,7 @@
 > **Developer toolkit สำหรับนักพัฒนาไทย** — ใช้งานได้ทันทีในเบราว์เซอร์ ไม่ต้องติดตั้ง ไม่ส่งข้อมูลออกไปไหน
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-6366f1?style=flat-square&logo=github)](https://devgreenpink.github.io/dev-utility-toolkit/)
-[![Version](https://img.shields.io/badge/version-2.9-34d399?style=flat-square)]()
+[![Version](https://img.shields.io/badge/version-2.10-34d399?style=flat-square)]()
 [![PWA](https://img.shields.io/badge/PWA-Installable-f472b6?style=flat-square)]()
 [![No Backend](https://img.shields.io/badge/No-Backend%20Required-22d3ee?style=flat-square)]()
 [![Offline Ready](https://img.shields.io/badge/Offline-Ready-fbbf24?style=flat-square)]()
@@ -33,6 +33,16 @@
 ลากไฟล์มาวางที่ไหนก็ได้ในหน้า ระบบดูจากชื่อไฟล์และเนื้อหาแล้วเปิดเครื่องมือให้ รูปภาพจะไปที่ QR & Barcode Reader
 
 ---
+
+## มีอะไรใหม่ใน v2.10
+
+- **Linux Commands เพิ่มเป็น 144 คำสั่ง**: คำสั่งพื้นฐาน (`pwd`, `mkdir -p`, `less`, `wc -l`, ...), SSH & REMOTE, USER & SYSTEM, ENV & SCHEDULE, TOOLS & CHECK
+  - ดู RAM และ **Java heap** (`jcmd GC.heap_info`, `jstat -gcutil`, heap dump, thread dump)
+  - SSH: `~/.ssh/config`, jump host (`ssh -J`), `ssh-copy-id`, `ssh -v`
+- **kubectl เพิ่มเป็น 152 คำสั่ง**: LABEL & SELECTOR, Service (selector / endpointslices / DNS), MEMORY & RESOURCE, JOB & AUTOSCALE, cordon / drain
+  - กลุ่ม **KUBESEAL**: `--fetch-cert`, `--raw`, `--merge-into`, `--validate` และ backup master key
+- **CLI Cheatsheets มีชุด Windows** (77 คำสั่ง): เช็ค IP / host / URL (`Test-NetConnection`, `curl.exe`, `Resolve-DnsName`), port, process, PATH, SSH, WSL
+- **กลุ่ม "อาการ: ..."** เรียงคำสั่งตามลำดับที่ควรรัน: CrashLoopBackOff, OOMKilled, ImagePullBackOff, Pending, Service เรียกไม่ได้, disk เต็ม, port ชน, Too many open files, RAM หมด, Permission denied (publickey), เว็บ / API เข้าไม่ได้ และอื่นๆ
 
 ## มีอะไรใหม่ใน v2.9
 

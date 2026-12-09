@@ -36,7 +36,7 @@ const TAB_META = {
   'gateway-tab': { title: 'Request Path', sub: 'Browser → Load Balancer → Kong → Service → Pod · nginx' },
   'qr-tab': { title: 'QR & Barcode Reader', sub: 'อ่าน QR และ barcode (EAN · UPC · Code 128 · Code 39 …) จากรูป คลิปบอร์ด หรือกล้อง · แยกฟิลด์ PromptPay / Thai QR พร้อมตรวจ CRC' },
   'jenkins-tab': { title: 'Jenkins CI/CD', sub: 'Jenkinsfile ทีละบรรทัด · shared library · CD แบบ GitOps · แก้ปัญหา pipeline' },
-  'clicheat-tab': { title: 'CLI Cheatsheets', sub: 'คำสั่ง Docker · DB2 CLP · Maven · pnpm ที่ใช้บ่อย' },
+  'clicheat-tab': { title: 'CLI Cheatsheets', sub: 'คำสั่ง Docker · DB2 CLP · Maven · pnpm · Windows ที่ใช้บ่อย' },
   'home-tab': { title: 'หน้าแรก', sub: 'วางอะไรก็ได้ แล้วจะเปิดเครื่องมือที่ใช่ให้ · เครื่องมือล่าสุด · รายการโปรด' },
   'changelog-tab': { title: 'อัปเดต', sub: 'แต่ละรุ่นออกวันไหน และมีอะไรใหม่' },
   'esan-agent-tab': { title: 'ESAN AI AGENT', sub: 'Claude Code plugin · ติดตั้ง · อัปเดต · เปิดใช้งานที่ localhost:4567 บนเครื่องตัวเอง' },
