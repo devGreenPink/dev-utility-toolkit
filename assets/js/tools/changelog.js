@@ -4,6 +4,10 @@
 // date = release day YYYY-MM-DD (Asia/Bangkok). An item is a string, or [text, ...sub-bullets].
 // `code` and **bold** are rendered; everything else is escaped.
 const CHANGELOG=[
+  {v:'2.11',date:'2026-12-09',items:[
+    '**Kubeseal แยกเป็นเมนูของตัวเอง** ใต้ DevOps & Infra: ติดตั้ง controller, seal / merge / validate, backup และ restore master key, ลำดับแก้อาการ unseal ไม่ผ่าน',
+    '**Windows Commands แยกเป็นเมนูของตัวเอง** (ย้ายออกจาก CLI Cheatsheets): เช็ค IP / host / URL, port, PATH, SSH, WSL',
+  ]},
   {v:'2.10',date:'2026-12-09',items:[
     ['**Linux Commands เพิ่มเป็น 144 คำสั่ง**: คำสั่งพื้นฐาน (`pwd`, `mkdir -p`, `less`, `wc -l`, ...), SSH & REMOTE, USER & SYSTEM, ENV & SCHEDULE, TOOLS & CHECK',
       'ดู RAM และ **Java heap** (`jcmd GC.heap_info`, `jstat -gcutil`, heap dump, thread dump)',

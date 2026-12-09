@@ -217,7 +217,7 @@
           </div>
           <div>
             <div class="app-name">อีสาน Dev Tools</div>
-            <div class="app-version">v2.10</div>
+            <div class="app-version">v2.11</div>
           </div>
         </div>
       </div>
@@ -374,6 +374,9 @@
             <div class="nav-item" data-tab="kubectl-tab" onclick="openTab(event, 'kubectl-tab')">
               <span class="nav-icon"><svg class="i" aria-hidden="true"><use href="#i-ship-wheel"/></svg></span> kubectl Cheatsheet
             </div>
+            <div class="nav-item" data-tab="kubeseal-tab" onclick="openTab(event, 'kubeseal-tab')">
+              <span class="nav-icon"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg></span> Kubeseal
+            </div>
             <div class="nav-item" data-tab="k8s-secret-tab" onclick="openTab(event, 'k8s-secret-tab')">
               <span class="nav-icon"><svg class="i" aria-hidden="true"><use href="#i-key"/></svg></span> K8s Secret Decoder
             </div>
@@ -382,6 +385,9 @@
             </div>
             <div class="nav-item" data-tab="linux-tab" onclick="openTab(event, 'linux-tab')">
               <span class="nav-icon"><svg class="i" aria-hidden="true"><use href="#i-terminal"/></svg></span> Linux Commands
+            </div>
+            <div class="nav-item" data-tab="windows-tab" onclick="openTab(event, 'windows-tab')">
+              <span class="nav-icon"><svg class="i" aria-hidden="true"><use href="#i-monitor"/></svg></span> Windows Commands
             </div>
             <div class="nav-item" data-tab="git-tab" onclick="openTab(event, 'git-tab')">
               <span class="nav-icon"><svg class="i" aria-hidden="true"><use href="#i-git-branch"/></svg></span> Git CLI
@@ -2139,6 +2145,18 @@
         <div id="kubectl-tab" class="tab-content">
           <div class="search-field"><svg class="i search-field-ic" aria-hidden="true"><use href="#i-search"/></svg><input type="text" id="kubectl-search" placeholder="ค้นหาคำสั่ง เช่น pod, log, exec, deploy" aria-label="ค้นหาคำสั่ง kubectl" oninput="filterKubectl(this.value)" /><button type="button" class="search-clear" aria-label="ล้างคำค้นหา" title="ล้างคำค้นหา" onclick="clearKubectl();document.getElementById('kubectl-search').focus()"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
           <div id="kubectl-list"></div>
+        </div>
+
+        <!-- KUBESEAL -->
+        <div id="kubeseal-tab" class="tab-content">
+          <div class="search-field"><svg class="i search-field-ic" aria-hidden="true"><use href="#i-search"/></svg><input type="text" id="kubeseal-search" placeholder="ค้นหาคำสั่ง เช่น seal, cert, backup, unseal" aria-label="ค้นหาคำสั่ง kubeseal" oninput="filterCmdTab(KUBESEAL_CMDS,'kubeseal-list',this.value)" /><button type="button" class="search-clear" aria-label="ล้างคำค้นหา" title="ล้างคำค้นหา" onclick="const s=document.getElementById('kubeseal-search');s.value='';filterCmdTab(KUBESEAL_CMDS,'kubeseal-list','');s.focus()"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+          <div id="kubeseal-list"></div>
+        </div>
+
+        <!-- WINDOWS -->
+        <div id="windows-tab" class="tab-content">
+          <div class="search-field"><svg class="i search-field-ic" aria-hidden="true"><use href="#i-search"/></svg><input type="text" id="windows-search" placeholder="ค้นหาคำสั่ง เช่น port, ip, url, path, ssh" aria-label="ค้นหาคำสั่ง Windows" oninput="filterCmdTab(WINDOWS_CMDS,'windows-list',this.value)" /><button type="button" class="search-clear" aria-label="ล้างคำค้นหา" title="ล้างคำค้นหา" onclick="const s=document.getElementById('windows-search');s.value='';filterCmdTab(WINDOWS_CMDS,'windows-list','');s.focus()"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+          <div id="windows-list"></div>
         </div>
 
         <!-- LINUX -->
